@@ -78,6 +78,21 @@
     "uploads/1798797724130-robo-dash.jpg"
    ],
    "id": "1798797741644"
+  },
+  {
+   "category": "competitions",
+   "title": "Robo Dash - 2026",
+   "year": "2026",
+   "short": "Participated in my very first line follower robot competition, Robo Dash 2026, organized by Nebula Institute of Technology.\n\nAs a first-time experience, it was a valuable opportunity to step beyond theoretical knowledge and explore the practical side of robotics, electronics, and programming.\nFrom designing and assembling the robot to troubleshooting, testing, and improving its performance, every stage brought new challenges and learning experiences.\n\nAlthough this was my first competition, it's definitely not the last. Looking forward to exploring more, building more, and taking on new challenges in robotics! ",
+   "details": "Participated in my very first line follower robot competition, Robo Dash 2026, organized by Nebula Institute of Technology, as a member of Team Syrax.\n\nThis competition was an exciting opportunity to move beyond theoretical knowledge and gain hands-on experience in robotics, electronics, and embedded systems. Being involved in the development of our line follower robot allowed me to explore the complete process, from hardware selection and circuit integration to programming, testing, troubleshooting, and performance optimization.\n\nOur robot was developed using an ESP32 microcontroller, N20 geared motors, a motor driver, and a buck converter, integrating hardware and software to achieve autonomous line-following functionality.\n\nThroughout the development process, we faced various challenges involving sensor responses, motor control, circuit connections, and robot movement accuracy. Identifying issues, testing different approaches, and making improvements helped us develop a better understanding of practical robotics and problem-solving.\n\nBeyond the technical experience, this competition strengthened my teamwork, collaboration, and ability to work under challenging conditions.\n\nAs my first experience in competitive robotics, Robo Dash 2026 has been an important milestone in my tech journey. This is just the beginning.\n\nTeam: Syrax\nCompetition: Robo Dash 2026\nCategory: Line Follower Robotics",
+   "link": "",
+   "linkedin": "",
+   "media": [
+    "uploads/1798797974052-3.1.jpg",
+    "uploads/1798797979390-3.2.jpg",
+    "uploads/1798797983351-3.3.jpg"
+   ],
+   "id": "1798797988898"
   }
  ]
 }
