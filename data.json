@@ -147,6 +147,19 @@
     "uploads/1798798641065-WhatsApp-Image-2027-01-01-at-15.41.40.jpeg"
    ],
    "id": "1798798650913"
+  },
+  {
+   "category": "projects",
+   "title": "PCB design ",
+   "year": "2026",
+   "short": "Designed my first Printed Circuit Board (PCB) using EasyEDA, gaining practical experience in schematic design, component placement, PCB layout, and track routing. This milestone strengthened my understanding of electronic circuit design and provided valuable hands-on exposure to translating circuit concepts into a physical hardware design.",
+   "details": "",
+   "link": "",
+   "linkedin": "",
+   "media": [
+    "uploads/1798799191527-circuit2.png"
+   ],
+   "id": "1798799193710"
   }
  ]
 }
