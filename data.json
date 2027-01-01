@@ -43,15 +43,17 @@
    "id": "2"
   },
   {
-   "id": "3",
    "category": "brand",
-   "title": "360 Compo",
+   "title": "360 ",
    "year": "2026",
-   "short": "Curated component reference and build notes for rapid circuit prototyping.",
+   "short": "360 is a multi-venture brand built around innovation, creativity, and entrepreneurship. Bringing together diverse services and business ventures under one identity, 360 operates across several sectors, including electronics components (360 Compo), photography and videography (Kalyani 360), fashion and apparel (360 Apparel). Our vision is to create a growing ecosystem of brands, connecting different ideas and opportunities through one unified identity.",
    "details": "",
-   "link": "https://360-compo.vercel.app/",
+   "link": "",
    "linkedin": "",
-   "media": []
+   "media": [
+    "uploads/1798798339150-WhatsApp-Image-2027-01-01-at-15.41.39.jpeg"
+   ],
+   "id": "3"
   },
   {
    "category": "awards",
