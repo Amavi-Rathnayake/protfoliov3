@@ -1,9 +1,60 @@
 {
- "profile": {"name":"Amavi Rathnayake","role":"Physics and Electronics undergraduate, University of Kelaniya","headline":"Curious about physics. Building with electronics.","intro":"First-year undergraduate who likes building projects, joining competitions and doing research.","photo":"","cv":"","linkedin":"","github":"","email":""},
+ "profile": {
+  "name": "Amavi Rathnayake",
+  "role": "Physics and Electronics undergraduate, University of Kelaniya",
+  "headline": "Hello, I'm Amavi - a Physics and Electronics undergraduate exploring the intersection of electronics, emerging technologies, and real-world innovation.",
+  "intro": "An undergraduate in Physics and Electronics at the University of Kelaniya, passionate about exploring scientific concepts, understanding emerging technologies, and transforming innovative ideas into practical solutions. Interested in electronics, physics, circuit design, experimental research, and software development. Alongside my academic journey, I am also a co-founder and aspiring entrepreneur, gaining hands-on experience in business development, management, and bringing ideas to life through entrepreneurial ventures.",
+  "photo": "uploads/1798795654505-WhatsApp-Image-2026-12-31-at-21.24.19.jpeg",
+  "cv": "",
+  "linkedin": "https://www.linkedin.com/in/amavi-rathnayake-047394334?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
+  "github": "https://github.com/Amavi-Rathnayake",
+  "email": "amavirathnayake@gmail.com",
+  "phone": "+94 76 718 1798"
+ },
  "entries": [
-  {"id":"1","category":"projects","title":"Dual-Mode Touch Switch","year":"2026","short":"555 timer & RC-timed touch switch with copper-wire electrodes, Manual On/Off and Timer modes, and custom PCB design.","details":"","link":"","linkedin":"","media":[]},
-  {"id":"2","category":"projects","title":"PC Fan Air Purifier","year":"2026","short":"DIY compact air purifier built using PC cooling fans for quiet, low-power airflow.","details":"","link":"","linkedin":"","media":[]},
-  {"id":"3","category":"brand","title":"360 Compo","year":"2026","short":"Curated component reference and build notes for rapid circuit prototyping.","details":"","link":"https://360-compo.vercel.app/","linkedin":"","media":[]},
-  {"id":"4","category":"competitions","title":"E-Waste Innovation Challenge","year":"2026","short":"Repurposed salvaged power supplies and sensor modules into a low-cost bench tester.","details":"","link":"","linkedin":"","media":[]}
+  {
+   "id": "1",
+   "category": "projects",
+   "title": "Dual-Mode Touch Switch",
+   "year": "2026",
+   "short": "555 timer & RC-timed touch switch with copper-wire electrodes, Manual On/Off and Timer modes, and custom PCB design.",
+   "details": "",
+   "link": "",
+   "linkedin": "",
+   "media": []
+  },
+  {
+   "id": "2",
+   "category": "projects",
+   "title": "PC Fan Air Purifier",
+   "year": "2026",
+   "short": "DIY compact air purifier built using PC cooling fans for quiet, low-power airflow.",
+   "details": "",
+   "link": "",
+   "linkedin": "",
+   "media": []
+  },
+  {
+   "id": "3",
+   "category": "brand",
+   "title": "360 Compo",
+   "year": "2026",
+   "short": "Curated component reference and build notes for rapid circuit prototyping.",
+   "details": "",
+   "link": "https://360-compo.vercel.app/",
+   "linkedin": "",
+   "media": []
+  },
+  {
+   "id": "4",
+   "category": "competitions",
+   "title": "E-Waste Innovation Challenge",
+   "year": "2026",
+   "short": "Repurposed salvaged power supplies and sensor modules into a low-cost bench tester.",
+   "details": "",
+   "link": "",
+   "linkedin": "",
+   "media": []
+  }
  ]
 }
